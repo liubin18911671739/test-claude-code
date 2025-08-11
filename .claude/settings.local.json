@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(npm install)",
+      "Bash(npm audit:*)",
+      "Bash(npm run check-db:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run test-vectorization:*)",
+      "Bash(npm run dev:*)",
+      "Bash(curl:*)",
+      "Bash(unset http_proxy)",
+      "Bash(unset https_proxy)",
+      "Bash(sed:*)",
+      "Bash(npm run lint)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run build:*)",
+      "Bash(ping:*)",
+      "Bash(env)"
+    ],
+    "deny": []
+  }
+}
